@@ -2,6 +2,19 @@
 
 친구들과 여행 갈 때 **정산 · 일정 · 장소 투표 · 사진 앨범 · 위치 공유**를 한 번에.
 
+## 👀 이렇게 써요
+
+> 모임 만들기 → 친구 초대 → 여행 만들기 → 여행 중엔 일정·투표·위치 → 쓴 돈 적기 → 끝나면 정산 · 사진 모으기
+
+<table>
+<tr><td align="center" valign="top" width="33%"><img src="screenshots/01_login.png" width="240"><br><b>① 시작</b><br><sub>Google 계정으로 로그인</sub></td><td align="center" valign="top" width="33%"><img src="screenshots/02_home.png" width="240"><br><b>② 홈</b><br><sub>지금 여행 중 · 다가오는 여행 · 내 모임</sub></td><td align="center" valign="top" width="33%"><img src="screenshots/03_group.png" width="240"><br><b>③ 모임</b><br><sub>초대 코드로 친구 초대 → 여행 만들기</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><img src="screenshots/04_trip_overview.png" width="240"><br><b>④ 여행 개요</b><br><sub>지금 일정 · 친구 위치 · 내 정산 · 앨범</sub></td><td align="center" valign="top" width="33%"><img src="screenshots/05_schedule.png" width="240"><br><b>⑤ 일정</b><br><sub>날짜별 일정, 지금 하는 일정 강조, 길찾기</sub></td><td align="center" valign="top" width="33%"><img src="screenshots/06_votes.png" width="240"><br><b>⑥ 장소 투표</b><br><sub>가고 싶은 곳 올리고 투표 → 일정에 넣기</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><img src="screenshots/09_add_expense.png" width="240"><br><b>⑦ 지출 추가</b><br><sub>누가 냈는지 · 누구랑 나누는지</sub></td><td align="center" valign="top" width="33%"><img src="screenshots/07_settle.png" width="240"><br><b>⑧ 정산</b><br><sub>최소 송금 횟수로 자동 계산</sub></td><td align="center" valign="top" width="33%"><img src="screenshots/08_settle_more.png" width="240"><br><b>⑨ 잔액 · 지출 내역</b><br><sub>사람별 잔액, 지출 수정·삭제</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><img src="screenshots/10_album.png" width="240"><br><b>⑩ 공유 앨범</b><br><sub>구글 포토 + 시놀로지 NAS</sub></td><td align="center" valign="top" width="33%"><img src="screenshots/11_participants.png" width="240"><br><b>⑪ 참가자 · 게스트</b><br><sub>못 가는 친구 빼기, 앱 없는 친구는 게스트로</sub></td></tr>
+</table>
+
+<sub>예시 데이터로 찍은 화면이에요.</sub>
+
 ## 📲 설치
 
 **[최신 버전 다운로드 (gachiga.apk)](https://github.com/siayor/gachiga-release/releases/latest/download/gachiga.apk)**
