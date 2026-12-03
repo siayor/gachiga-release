@@ -10,7 +10,8 @@
 <tr><td align="center" valign="top" width="33%"><img src="screenshots/01_login.png" width="240"><br><b>① 시작</b><br><sub>Google 계정으로 로그인</sub></td><td align="center" valign="top" width="33%"><img src="screenshots/02_home.png" width="240"><br><b>② 홈</b><br><sub>지금 여행 중 · 다가오는 여행 · 내 모임</sub></td><td align="center" valign="top" width="33%"><img src="screenshots/03_group.png" width="240"><br><b>③ 모임</b><br><sub>초대 코드로 친구 초대 → 여행 만들기</sub></td></tr>
 <tr><td align="center" valign="top" width="33%"><img src="screenshots/04_trip_overview.png" width="240"><br><b>④ 여행 개요</b><br><sub>지금 일정 · 친구 위치 · 내 정산 · 앨범</sub></td><td align="center" valign="top" width="33%"><img src="screenshots/05_schedule.png" width="240"><br><b>⑤ 일정</b><br><sub>날짜별 일정, 지금 하는 일정 강조, 길찾기(카카오맵·네이버 지도·티맵·구글 지도)</sub></td><td align="center" valign="top" width="33%"><img src="screenshots/06_votes.png" width="240"><br><b>⑥ 장소 투표</b><br><sub>가고 싶은 곳 올리고 투표 → 일정에 넣기</sub></td></tr>
 <tr><td align="center" valign="top" width="33%"><img src="screenshots/09_add_expense.png" width="240"><br><b>⑦ 지출 추가</b><br><sub>누가 냈는지 · 누구랑 나누는지</sub></td><td align="center" valign="top" width="33%"><img src="screenshots/07_settle.png" width="240"><br><b>⑧ 정산</b><br><sub>최소 송금 횟수로 자동 계산</sub></td><td align="center" valign="top" width="33%"><img src="screenshots/08_settle_more.png" width="240"><br><b>⑨ 잔액 · 지출 내역</b><br><sub>사람별 잔액, 지출 수정·삭제</sub></td></tr>
-<tr><td align="center" valign="top" width="33%"><img src="screenshots/10_album.png" width="240"><br><b>⑩ 공유 앨범</b><br><sub>구글 포토 + 시놀로지 NAS</sub></td><td align="center" valign="top" width="33%"><img src="screenshots/11_participants.png" width="240"><br><b>⑪ 참가자 · 게스트</b><br><sub>못 가는 친구 빼기, 앱 없는 친구는 게스트로</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><img src="screenshots/10_album.png" width="240"><br><b>⑩ 공유 앨범</b><br><sub>구글 포토 + 시놀로지 NAS</sub></td><td align="center" valign="top" width="33%"><img src="screenshots/11_participants.png" width="240"><br><b>⑪ 참가자 · 게스트</b><br><sub>못 가는 친구 빼기, 앱 없는 친구는 게스트로</sub></td><td align="center" valign="top" width="33%"><img src="screenshots/12_map.png" width="240"><br><b>⑫ 지도</b><br><sub>일정 순서 핀 · 친구 위치 · 위치 공유 (아이폰 웹 화면, 앱은 구글 지도)</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><img src="screenshots/13_directions.png" width="240"><br><b>⑬ 길찾기</b><br><sub>카카오맵 · 네이버 지도 · 티맵 · 구글 지도 중 고르기</sub></td></tr>
 </table>
 
 <sub>예시 데이터로 찍은 화면이에요.</sub>
@@ -40,6 +41,8 @@
 위치 공유는 웹에서도 되지만, 아이폰 웹은 백그라운드 위치를 받을 수 없어서 **같이가 화면을 열어 둔 동안만** 내 위치가 올라가요. 친구 위치 보기는 언제나 돼요.
 
 ## 🧭 길찾기
+
+<img src="screenshots/13_directions.png" width="240">
 
 일정의 **길찾기**를 누르면 카카오맵 · 네이버 지도 · 티맵 · 구글 지도 중에서 골라요. 마지막에 고른 앱이 맨 위에 와요.
 
